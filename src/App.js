@@ -1,5 +1,5 @@
 import './App.css';
-import Component from './components03/practice/RegisterPage'
+import Component from './components04/practice/PostPage'
 
 const App = ()=> {
     return (
