@@ -1,5 +1,5 @@
 import './App.css';
-import Component from './components05/practice/CartPage'
+import Component from './components06/practice/color/ColorPage.jsx'
 
 const App = ()=> {
     return (
