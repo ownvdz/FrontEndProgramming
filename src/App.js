@@ -1,5 +1,5 @@
 import './App.css';
-import Component from './components06/practice/color/ColorPage.jsx'
+import Component from './components08/practice/MainRouter'
 
 const App = ()=> {
     return (
