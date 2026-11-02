@@ -1,5 +1,5 @@
 import './App.css';
-import Component from './components08/practice/MainRouter'
+import Component from './components08/practice2/MainRouter'
 
 const App = ()=> {
     return (
