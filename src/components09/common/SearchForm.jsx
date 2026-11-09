@@ -24,7 +24,7 @@ const SearchForm = ({query}) => {
                 <Form onSubmit={onSubmit}>
                     <InputGroup>
                         <Form.Control ref={textRef} value={text} onChange={(e)=>setText(e.target.value)} placeholder='검색어'/>
-                        <Button type='submit'>검색</Button>
+                        <Button variant='success' type='submit'>검색</Button>
                     </InputGroup>
                 </Form>
             </Col>

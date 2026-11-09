@@ -7,10 +7,12 @@ const PagingButton = ({page, last, query}) => {
     
     return (
         <div className='text-center mt-3'>
-            <Button onClick={()=>navi(`${pathname}?page=${page-1}&query=${query}`)} 
+            <Button variant='success' 
+                onClick={()=>navi(`${pathname}?page=${page-1}&query=${query}`)} 
                 disabled={page===1}>이전</Button>
             <span className='mx-3'>{page}/{last}</span>
-            <Button onClick={()=>navi(`${pathname}?page=${page+1}&query=${query}`)} 
+            <Button variant='success'
+                onClick={()=>navi(`${pathname}?page=${page+1}&query=${query}`)} 
                 disabled={page===last}>다음</Button>
         </div>
     )
