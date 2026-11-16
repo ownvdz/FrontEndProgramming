@@ -34,7 +34,7 @@ const LoginPage = () => {
             signInWithEmailAndPassword(auth, email, pass).then(success=>{
                 sessionStorage.setItem('email', email);
                 sessionStorage.setItem('uid', success.user.uid);
-                navi(-1);
+                navi('/');
             }).catch(error=>{
                 setAlert({show:true, message:error.message});
             })
